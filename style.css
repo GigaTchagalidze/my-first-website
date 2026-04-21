@@ -1,19 +1,5 @@
-<style>
-    h1 {
-    
-    text-align: center;
-    color: rgb(123, 102, 255);
-    background-color: rgb(48, 48, 48);
-    margin: 0;
-    padding: 12px;
-    font-weight: normal;
-    
-    
-}
 
-    
-
-
+    <style>
 
 
 button {
@@ -118,9 +104,15 @@ input, textarea {
     padding: 10px;
     border-radius: 5px;
     border: none;
-}
     
+}
+h1 {
+    text-align: center;
+     color: rgb(123, 102, 255);
+    background-color: rgb(48, 48, 48);
+    margin: 0;
+    padding: 12px;
+    font-weight: normal;
+}
 
-
-
-</style>
+    </style>
