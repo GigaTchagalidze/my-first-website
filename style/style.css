@@ -1,105 +1,156 @@
-button {
-  background-color: grey;
-}
-
 body {
-  background-color: darkgrey;
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: linear-gradient(to right, #1e1e2f, #2a2a40);
-  color: white;
-  overflow-y: scroll;
-}
-header {
-  background: #333;
-  padding: 15px;
-  text-align: center;
-  font-size: 28px;
-  color: #8a7cff;
+    background-image: url(https://images.unsplash.com/photo-1516528387618-afa90b13e000?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8anVuZ2xlfGVufDB8fDB8fHww);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; /* ფონი რომ ადგილზე გაიყინოს */
+    padding: 40px 50px;
+    box-sizing: border-box;
+    border: 10px solid blanchedalmond;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
 }
 
-nav a {
-  color: white;
-  text-decoration: none;
-  padding: 8px 15px;
-  border-radius: 8px;
-  transition: 0.3s;
-}
 nav {
-  text-align: center;
-}
-nav {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  background: #444;
-  padding: 10px;
-}
-
-nav a:hover {
-  background: #8a7cff;
-}
-div {
-  text-align: center;
-  padding-top: 80px;
-  font-size: 60px;
-  font-weight: bold;
-}
-.class {
-  text-align: center;
-  font-size: 30px;
-  padding-top: 40px;
-  font-weight: normal;
-}
-html {
-  scroll-behavior: smooth;
-}
-section {
-  padding: 60px 20px;
-  text-align: center;
-  font-size: 20px;
-}
-button {
-  padding: 10px 20px;
-  border: none;
-  background: #8a7cff;
-  color: white;
-  border-radius: 8px;
-  cursor: pointer;
-  text-align: center;
-  justify-content: center;
-  display: flex;
-  margin-top: 50px;
-  margin-left: 710px;
-}
-.cards {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  flex-wrap: wrap;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: blanchedalmond;
+    border: solid black;
+    border-radius: 10px;
+    align-items: center;
+    height: 50px; 
+    
+    /* აი ეს ორი ხაზი გჭირდება ჩამოსაყოლებლად: */
+    position: sticky;
+    top: 40px;
+    z-index: 100; /* ეს უზრუნველყოფს, რომ მენიუ სხვა ტექსტების ან სურათების უკან არ დაიმალოს სქროლვისას */
 }
 
-.card {
-  background: #3a3a55;
-  padding: 20px;
-  width: 200px;
-  border-radius: 10px;
-  font-size: 15px;
+a {
+    color: black;
+    text-decoration: none; /* ქვედა ხაზის მოსაშორებლად */
 }
-/* Contact */
-input,
-textarea {
-  width: 80%;
-  margin: 10px 0;
-  padding: 10px;
-  border-radius: 5px;
-  border: none;
+
+/* ახალი კონტეინერი, რომელიც ტექსტს შუაში მოაქცევს და სიგანეს შეუზღუდავს */
+.content-wrapper {
+    max-width: 900px;      /* ტექსტი რომ ძალიან არ გაიწელოს სიგანეზე */
+    margin: 0 auto;        /* მთლიან ბლოკს აცენტრებს ეკრანზე */
+    text-align: center;    /* შიგნით არსებულ ტექსტებს სვამს შუაში */
+    padding-top: 60px;     /* ძველი 200px-ის ნაცვლად უფრო ნორმალური დაშორება */
 }
-h1 {
-  text-align: center;
-  color: rgb(123, 102, 255);
-  background-color: rgb(48, 48, 48);
-  margin: 0;
-  padding: 12px;
-  font-weight: normal;
+
+.text2 {
+    color: white;
+    font-size: 40px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.text {
+    color: white;
+    font-size: 20px;
+    line-height: 1.6;      /* სტრიქონებს შორის მანძილი, რომ კითხვა გაადვილდეს */
+}
+
+/* კატების ბარათების სექცია */
+.parent {
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+    height: 300px;         /* ბარათებს სჭირდებათ სიმაღლე, რომ სურათი გამოჩნდეს */
+}
+
+.parent > div {
+    flex: 1;
+    display: flex;         /* ლინკი რომ ბარათის ცენტრში ჩაჯდეს */
+    justify-content: center;
+    align-items: center;
+    border: 3px solid white;
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.parent > div a {
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    background-color: rgba(0, 0, 0, 0.5); /* ტექსტის უკან მუქი ფონი, რომ გამოჩნდეს */
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* სურათების ლინკები (აქ ყველაფერი სწორად გეწერა) */
+.lion { background-image: url(https://cdn2.ipn.ge/media/photo/2015_02/0-00-1AAAAAAIVN/lomi.jpg); }
+.leopard { background-image: url(https://wildlifesos.org/wp-content/uploads/2025/08/George.jpg); }
+.tiger { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSTQf-Ojdc65uqbr37ca8S9HtEZ-OtPrzEHw&s); }
+.avaza { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIqXcBXL5BSwsRscjkjtGLeZqZ3J2i_2ogVg&s); }
+.Sleopard { background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Dm6KV1LtUVQ9rDxyTBpFtPiObbhFIRV39Q&s); }
+/* ფორმის ძირითადი კონტეინერი */
+.contact-form {
+    background-color: rgba(0, 0, 0, 0.6); /* ნახევრად გამჭვირვალე მუქი ფონი */
+    border: 2px solid blanchedalmond;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 30px;
+    text-align: left; /* ტექსტის ლეიბლები რომ მარცხნიდან დაიწყოს */
+}
+
+/* თითოეული ველის ბლოკი */
+.form-group {
+    display: flex;
+    flex-direction: column; /* ლეიბლი და ინპუტი ერთმანეთის ქვეშ რომ იყოს */
+    margin-bottom: 20px;
+    border: none;
+    padding: 0;
+    padding-top: 0; /* ძველი დივის პადინგების გასანულებლად */
+    margin-top: 0;
+}
+
+/* ველების დასახელებები (Labels) */
+.form-group label {
+    color: blanchedalmond;
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* ტექსტური ინპუტები და ტექსტარეა */
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* ინპუტზე დაწკაპუნებისას (Focus) */
+.form-group input:focus, 
+.form-group textarea:focus {
+    border: 2px solid gold;
+}
+
+/* გაგზავნის ღილაკი */
+.submit-btn {
+    background-color: blanchedalmond;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+/* მაუსის მიტანისას ღილაკის ეფექტი */
+.submit-btn:hover {
+    background-color: gold;
 }

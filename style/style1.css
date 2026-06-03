@@ -1,0 +1,20 @@
+h1 {
+    display: flex;
+    justify-content: center;
+     color: #e0e0e0;
+}
+p {
+    display: flex;
+    font-size: 25px;
+    color: #e0e0e0;
+    flex-wrap: wrap;
+    
+}
+body {
+background-color: rgb(34, 33, 33);
+border:white solid 10px;
+}
+img {
+    width: 500px;
+    height: auto;
+}
